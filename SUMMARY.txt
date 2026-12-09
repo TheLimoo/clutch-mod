@@ -1,0 +1,63 @@
+🎮 CLUTCH MOD - خلاصه
+
+═══════════════════════════════════════════════════
+
+📦 فایلهای آماده (در /tmp/opencode/clutch/out/)
+
+1. README_FA.md
+   ➜ شروع سریع و راهنمای کاربر
+   ➜ گزینه‌های مختلف استفاده
+
+2. ModMenuService.kt (6.2 KB)
+   ➜ کد Kotlin برای floating overlay menu
+   ➜ دکمه‌ها برای تغییر: پول، سکه، گریپ، شتاب، سرعت
+   ➜ Toast notifications برای تایید تغییرات
+   ➜ Support Android 5.0+
+
+3. modify_prefs.py (5.9 KB)
+   ➜ ابزار Python برای تغییر مقادیر
+   ➜ کار روی PC/Mac بدون نیاز ADB
+   ➜ استفاده ساده: 
+     python3 modify_prefs.py --money 999999 --unlimited-speed
+
+4. MODDING_GUIDE.md
+   ➜ راهنمای مفصل (۹ مرحله)
+   ➜ APK decompile، add service، compile، sign
+   ➜ نیازمند: Java 11+, apktool, jarsigner
+
+═══════════════════════════════════════════════════
+
+✅ تکمیل شده:
+
+✓ APK structure analysis
+✓ Game stat keywords identification (money/coin/grip/accel/speed)
+✓ Overlay service code (Kotlin)
+✓ Python tool for preferences
+✓ Comprehensive user guides (Farsi + English)
+✓ Troubleshooting section
+
+═══════════════════════════════════════════════════
+
+⏳ باقی‌مانده:
+
+○ APK compilation (نیازمند Java environment)
+○ APK signing/keystore setup
+○ Testing on real device/emulator
+○ Optional: UI refinement for overlay
+
+═══════════════════════════════════════════════════
+
+🔗 Original APK:
+   https://www.dl.farsroid.com/game/Clutch-3.2+APK(www.Farsroid.com).apk
+
+📱 Target: Clutch 3.2 (ir.nomogame.ClutchGame)
+🎯 Mods: Money, Coins, Grip, Acceleration, Speed Limit
+
+═══════════════════════════════════════════════════
+
+کاربر می‌تونه:
+
+1. Python tool رو بلافاصله استفاده کنه (ساده‌تر)
+2. یا راهنما رو دنبال کنه و APK custom بسازه (پیشرفته‌تر)
+
+═══════════════════════════════════════════════════
